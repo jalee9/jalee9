@@ -72,6 +72,7 @@ Everything here is built to be **shared, remixed, and improved**.
 
 ### ✨Team Em Dash Forever
 
+Em Dashes were around long before AI. As someone who's been a fond user of the em dash, it hurts my heart to see it get all this hate.  Thus, I'm Team Em Dash forever!
 Why? Because an em dash represents — a pause. A shift. A continuation.
 > Not just what we build—but how we think while building it.
 
